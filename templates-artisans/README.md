@@ -17,3 +17,11 @@ Paramètres (facultatifs) : `nom`, `ville`, `logo` (HTTPS), `photo` (HTTPS), `te
 ## Contrôle
 
 `node --check worker.mjs`. Vérifier les routes et assets, la largeur 390 px, les CTA vers la section contact et la génération d'URL sur l'atelier. Ce prototype ne dispose pas encore d'une interface d'administration authentifiée ni de création automatique de fiches persistantes.
+
+## Version 2027
+
+Sites complets responsive. Les prestations sont configurables dans l'atelier via `service1` à `service3` et `desc1` à `desc3`. Accordéons de prestations et de FAQ, menu mobile, navigation persistante, CTA mobile, animations respectant la préférence de réduction de mouvement. Le simulateur de demande de devis ne transmet aucune donnée.
+
+Photographies supplémentaires, toutes issues de Pexels (illustrations, non réalisations revendiquées) : [installation de prises](https://www.pexels.com/photo/an-electrician-using-pliers-to-repair-the-ac-power-plugs-and-sockets-5691590/), [éclairage](https://www.pexels.com/photo/round-shaped-lamps-in-a-living-room-4064449/), [salle de bain](https://www.pexels.com/photo/modern-bathroom-interior-with-bathtub-and-minimalist-furniture-6538889/), [raccord](https://www.pexels.com/photo/a-person-holding-brown-doorknob-7220892/).
+
+Tests locaux sous Chromium à 390 et 1440 px : menu mobile, accordéons, parcours devis local, chargement des images, absence de débordement horizontal et erreurs JS. 
